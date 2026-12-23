@@ -1,5 +1,7 @@
-venv/
-__pycache__/
-*.pyc
 .env
-.vscode/
+*.crt
+*.key
+placement_backup.sql
+__pycache__/
+venv/
+.venv/
